@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You Animation</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #0f172a;
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    .thank-you {
+      font-size: 3.5rem;
+      font-weight: bold;
+      color: #38bdf8;
+      border-right: 4px solid #38bdf8;
+      white-space: nowrap;
+      overflow: hidden;
+      width: 0;
+      margin: 0 auto;
+      animation: typing 2.5s steps(10) forwards, blink 0.75s infinite;
+    }
+
+    .sub-text {
+      font-size: 1.2rem;
+      color: #94a3b8;
+      margin-top: 15px;
+      opacity: 0;
+      animation: fadeIn 1.5s ease-in 2.8s forwards;
+    }
+
+    /* Typewriter animation */
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    /* Cursor blink effect */
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+
+    /* Fade in animation */
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="fuck-you">fuck You!</h1>
+    <p class="sub-text">আপনাকে অসংখ্য ধন্যবাদ।</p>
+  </div>
+
+</body>
+  </html>
